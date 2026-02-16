@@ -1,0 +1,325 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #0C5DA5;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 12vh;
+    
+}
+a {
+    color: white;
+    text-decoration: none;
+
+}
+li {
+    list-style: none;
+    font-family: "SN Pro", sans-serif;
+    font-size: 24px;
+    color: black;
+}
+ul {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+nav {
+    width: 80%;
+}
+.logo {
+    width: 110px
+}
+h1,h2 {
+    color:#0C5DA5;
+    text-align: center;
+    margin: 20px 0;
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+}
+main {
+    padding: 0 5px;
+}
+p {
+    font-family: "SN Pro", sans-serif;
+    font-size: 22px;
+    text-indent: 30px;
+}
+article img{
+    height: 100%;
+    width: 250px;
+    border-radius: 20px 0 0 20px;
+}
+
+
+.wrap {
+    display: flex;
+    gap: 15px;
+    border: 2px solid #0C5DA5;
+    width: 29%;
+    border-radius: 20px;
+    margin: 25px
+}
+.wrap:hover{
+transform: scale(1.05);
+}
+.wr {
+    display: flex;
+    flex-direction: column;
+}
+.cars {
+    display: flex;
+    flex-wrap: wrap;
+}
+.name {
+    font-weight: 900;
+}
+article ul li{
+    font-size: 17px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    padding: 10% 35%;
+    gap: 20px;
+    
+}
+.inp {
+    display: flex;
+    flex-direction: column;
+}
+input, button {
+    border-radius: 10px;
+    height: 35px;
+    border: 3px solid #0C5DA5;
+}
+.contact {
+    border: 3px solid #0C5DA5;
+    margin: 10% 20% 15% 20%;
+    border-radius: 30px;
+}
+footer {
+    background-color: #0C5DA5;
+    height: 14vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    justify-content: space-between;
+
+}
+
+.sc {
+    width: 50px;
+    
+}
+
+.burger {
+    display: none;
+    flex-direction: column;
+    height: 22px;
+    width: 30px;
+    justify-content: space-around;
+    cursor: pointer;
+    position: absolute;
+    top: 40px;
+    right: 10px;
+    
+}
+.burger span {
+    height: 2px;
+    background-color: white 
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 0 20px;
+    }
+    .burger {
+        display: flex;
+        }
+    .menu {
+        display: none;
+    }
+    .burger.active span:nth-child(1) {
+        transform: rotate(45deg) translateY(8px);
+
+    }
+    .burger.active span:nth-child(2) {
+        display: none;
+    }
+    .burger.active span:nth-child(3) {
+        transform: rotate(-45deg) translateY(-11px);
+    }
+    .menu.show {
+        display: flex;
+        flex-direction: column;
+    }
+    main {
+        display: flex;
+        flex-direction: column;
+        padding: 0 15px;
+    }
+    .cars {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+    }
+    
+    
+    ul {
+    display: flex;
+    width: 50%;
+    }
+    .sc {
+        width: 30px;
+    }
+    
+    p {
+    font-size: 22px;
+    text-indent: 30px;
+   
+    }
+    .k {
+        width: 350px;
+    }
+    article img {
+    height: 100%;
+    width: 100%;
+    border-radius: 20px 20px 0 0;
+    }
+    .wrap {
+        flex-direction: column;
+        width: 80%;
+        
+        
+    }
+    .wr {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        margin-bottom: 10px;
+        gap: 10px;
+    }
+    .contact {
+    border: 3px solid #0C5DA5;
+    margin: 10% 5% 15% 5%;
+    border-radius: 30px;
+    }
+    
+    form {
+    display: flex;
+    flex-direction: column;
+    padding: 10% 10%;
+    gap: 20px;
+    
+    }
+    
+}
+
+@media (max-width: 548px) {
+    header {
+        padding: 0 20px;
+    }
+    .burger {
+        display: flex;
+        }
+    .menu {
+        display: none;
+    }
+    .burger.active span:nth-child(1) {
+        transform: rotate(45deg) translateY(8px);
+
+    }
+    .burger.active span:nth-child(2) {
+        display: none;
+    }
+    .burger.active span:nth-child(3) {
+        transform: rotate(-45deg) translateY(-11px);
+    }
+    .burger.active span {
+        position: absolute;
+        top: 5px;
+        right: 20px;
+        z-index: 100;
+        display: flex;
+    }
+    .menu.show {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        background-color: #0C5DA5;
+        border: 4px solid black;
+        border-radius: 20px;
+        top: 0;
+        right: 0;
+        width: 65%;
+    }
+    main {
+        display: flex;
+        flex-direction: column;
+        padding: 0 15px;
+    }
+    .cars {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+    }
+    
+    
+    ul {
+    display: flex;
+    width: 50%;
+    }
+    .sc {
+        width: 30px;
+    }
+    
+    p {
+    font-size: 22px;
+    text-indent: 30px;
+   
+    }
+    .k {
+        width: 350px;
+    }
+    article img {
+    height: 100%;
+    width: 100%;
+    border-radius: 20px 20px 0 0;
+    }
+    .wrap {
+        flex-direction: column;
+        width: 80%;
+        
+        
+    }
+    .wr {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        margin-bottom: 10px;
+        gap: 10px;
+    }
+    .contact {
+    border: 3px solid #0C5DA5;
+    margin: 10% 5% 15% 5%;
+    border-radius: 30px;
+    }
+    
+    form {
+    display: flex;
+    flex-direction: column;
+    padding: 10% 10%;
+    gap: 20px;
+    
+    }
+    
+}
+
+
